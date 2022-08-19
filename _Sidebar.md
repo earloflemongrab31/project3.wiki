@@ -14,5 +14,5 @@ System.out.println(a);
     2. 두 번째의 두 번째
 2. 두 번째
 # 체크리스트 
-- [ ![](https://www.etoday.co.kr/news/view/1922132#)] 비어있는 체크박스 
+- [ ] 비어있는 체크박스 
 - [x] 체크된 체크박스 
